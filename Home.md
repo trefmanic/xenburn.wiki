@@ -1,3 +1,3 @@
 Contents:
-* [Screenshots](../Screenshots)
+* [Screenshots](Screenshots)
 
